@@ -274,21 +274,13 @@
             <p class="project-desc">Motion simulation platforms for flight, racing, and immersive experiences. Designing and engineering compact multi-axis motion bases for home and commercial use.</p>
         </a>
 
-        <a class="project" href="https://gaugedeck.com" target="_blank" rel="noopener">
-            <div class="project-top">
-                <span class="project-name">Gaugedeck</span>
-                <span class="project-label">Massdeck product</span>
-            </div>
-            <p class="project-desc">Visual gauge editor and real-time rendering engine for flight, racing, and any simulator.</p>
-        </a>
-
         <a class="project" href="https://github.com/austinnixholm/ThreeFingerDrag" target="_blank" rel="noopener">
             <div class="project-top">
                 <span class="project-name">ThreeFingerDrag</span>
                 <span class="project-label">Open source</span>
             </div>
             <p class="project-desc">Windows precision touchpad utility that enables macOS-style three-finger window dragging.</p>
-            <p class="project-stat">3,000+ downloads  ·  70+ GitHub stars</p>
+            <p class="project-stat">3,300+ downloads  ·  80+ GitHub stars</p>
         </a>
     </div>
 
@@ -333,7 +325,7 @@
     // Cursor tracking with heavy smoothing
     let mouseX = 0.5, mouseY = 0.5;
     let smoothX = 0.5, smoothY = 0.5;
-    const ease = 0.002; // very gradual, ~8-10 second follow
+    const ease = 0.0023; // ~15% faster follow
 
     document.addEventListener('mousemove', function(e) {
         mouseX = e.clientX / w;
